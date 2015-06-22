@@ -1,5 +1,9 @@
 # 投稿指南
 
+0, 总则：
+
+我们欢迎 GNU/Linux 爱好者来 fdzh.org 投稿，稿件会先放入二级目录( http://www.fdzh.org/blog )供大家查看，如果被加精后可以进入首页。
+
 1, 稿件内容：
 
 包括但不限于 Fedora，Linux ，FOSS 及 Fedora 相关会议/Party 等。
