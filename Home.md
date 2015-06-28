@@ -40,8 +40,8 @@ image: 稿件图片
 
 6, 稿件提交:
 
-* [Fork](https://github.com/FZUG/fzug.github.io/fork/) 本 Repo
+* [Fork](https://github.com/fdzh/fdzh.github.io/fork/) 本 Repo
 * 在 `_posts/blog/` 下新建形如 `20XX-XX-XX-标题.md` 的文件，如 `2015-03-27-copr-ucloud.md`
 * 依照第 3 条说明的稿件形式进行排版。
-* 提交 [PR](https://github.com/FZUG/fzug.github.io/compare/)
+* 提交 [PR](https://github.com/fdzh/fdzh.github.io/compare/)
 * 等待社区成员审核后即可 Merge
