@@ -28,7 +28,7 @@ image: 稿件图片
 
 ```
 
-可参考[本文](https://raw.githubusercontent.com/fdzh/fdzh.github.io/master/_posts/blog/2015-01-17-fedora-21-beijing.md)
+MarkDown 格式可参考[本文](https://raw.githubusercontent.com/fdzh/fdzh.github.io/master/_posts/blog/2015-01-17-fedora-21-beijing.md)，效果: http://www.fdzh.org/blog/2015/01/17/fedora-21-beijing/ 
 
 4, 加精：
 
@@ -45,3 +45,4 @@ image: 稿件图片
 * 依照第 3 条说明的稿件形式进行排版。
 * 提交 [PR](https://github.com/fdzh/fdzh.github.io/compare/)
 * 等待社区成员审核后即可 Merge
+* 如果你没有github账户或者觉得投稿很麻烦，请直接发送稿件到[本邮箱](mailto:ray@fdzh.org)
